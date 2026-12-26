@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" fill="none" role="img" aria-label="技术栈：JavaScript、TypeScript、Python、HTML、CSS、Canvas、Git、Docker">
+  <rect width="1200" height="150" rx="16" fill="#161B22"/>
+  <text x="56" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#58A6FF">03 — 技术栈</text>
+  <rect x="56" y="78" width="126" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="74" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">JavaScript</text>
+  <rect x="194" y="78" width="126" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="212" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">TypeScript</text>
+  <rect x="332" y="78" width="90" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="350" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">Python</text>
+  <rect x="434" y="78" width="72" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="452" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">HTML</text>
+  <rect x="518" y="78" width="63" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="536" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">CSS</text>
+  <rect x="593" y="78" width="90" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="611" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">Canvas</text>
+  <rect x="695" y="78" width="63" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="713" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">Git</text>
+  <rect x="770" y="78" width="90" height="42" rx="21.0" fill="#0D1117" stroke="#21262D" stroke-width="1.5"/>
+  <text x="788" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#C9D1D9">Docker</text>
+  <rect x="0.75" y="0.75" width="1198.5" height="148.5" rx="15.25" fill="none" stroke="#21262D" stroke-width="1.5"/>
+</svg>

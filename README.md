@@ -1,31 +1,42 @@
+<a href="https://ethengan.github.io/Ethengan/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="EthanGan — 把复杂留给自己，把简单交给用户。" src="assets/hero-light.svg" width="100%">
+  </picture>
+</a>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="EthanGan — 开发者 · 专注构建简单而好用的产品" src="assets/header-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img alt="关于 EthanGan" src="assets/about-light.svg" width="100%">
 </picture>
 
-## 关于
+<a href="https://github.com/Ethengan/snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-light.svg">
+    <img alt="项目：snake —— 网页版贪吃蛇小游戏" src="assets/project-light.svg" width="100%">
+  </picture>
+</a>
 
-开发者，专注构建简单而好用的产品。
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="技术栈：JavaScript、TypeScript、Python、HTML、CSS、Canvas、Git、Docker" src="assets/stack-light.svg" width="100%">
+</picture>
 
-相信好的设计是「少即是多」—— 把一件事做对，比做很多件事更重要。
+<a href="https://ethengan.github.io/Ethengan/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
+    <img alt="联系 EthanGan — 一起做点好东西" src="assets/footer-light.svg" width="100%">
+  </picture>
+</a>
 
-## 近况
-
-- **正在做** — 一个你引以为傲的项目
-- **正在学** — 一项新东西
-- **可以问我** — 你的擅长领域
-
-## 技术栈
-
-- **语言** — `JavaScript` `TypeScript` `Python`
-- **前端** — `HTML` `CSS` `Canvas`
-- **工具** — `Git` `Docker`
-
-## 项目
-
-**[snake](https://github.com/Ethengan/snake)** — 现代风格的网页版贪吃蛇小游戏，原生 HTML / CSS / JS + Canvas，零依赖。
-
-## 找到我
-
-[GitHub](https://github.com/Ethengan) · [博客](https://example.com) · [邮箱](mailto:you@example.com)
+<p align="center">
+  <a href="https://ethengan.github.io/Ethengan/"><b>在线主页</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Ethengan">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://example.com">博客</a> &nbsp;·&nbsp;
+  <a href="mailto:you@example.com">邮箱</a>
+</p>

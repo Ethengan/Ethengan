@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" fill="none" role="img" aria-label="关于 EthanGan">
+  <rect width="1200" height="220" rx="16" fill="#161B22"/>
+  <text x="56" y="58" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#58A6FF">01 — 关于</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" fill="#C9D1D9">
+    <text x="56" y="106">开发者，专注构建简单而好用的产品。</text>
+    <text x="56" y="140">相信好的设计是「少即是多」——</text>
+    <text x="56" y="174">把一件事做对，比做很多件事更重要。</text>
+  </g>
+  <line x1="676" y1="40" x2="676" y2="180" stroke="#21262D" stroke-width="1.5"/>
+    <text x="712" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" fill="#6E7681">正在做</text>
+    <text x="820" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F0F6FC">一个你引以为傲的项目</text>
+    <text x="712" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" fill="#6E7681">正在学</text>
+    <text x="820" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F0F6FC">一项新东西</text>
+    <text x="712" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" fill="#6E7681">可以问</text>
+    <text x="820" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" fill="#F0F6FC">你的擅长领域</text>
+  <rect x="0.75" y="0.75" width="1198.5" height="218.5" rx="15.25" fill="none" stroke="#21262D" stroke-width="1.5"/>
+</svg>

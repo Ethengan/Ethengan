@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" fill="none" role="img" aria-label="联系 EthanGan — 一起做点好东西">
+  <rect width="1200" height="130" rx="16" fill="#FAFAFA"/>
+  <text x="56" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="3" fill="#3B82F6">04 — 联系</text>
+  <text x="56" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.3" fill="#09090B">一起做点好东西</text>
+  <g stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="304" y1="86" x2="332" y2="86"/>
+    <polyline points="324,78 332,86 324,94"/>
+  </g>
+  <text x="1144" y="76" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#71717A">ethengan.github.io/Ethengan</text>
+  <text x="1144" y="102" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#A1A1AA">github.com/Ethengan</text>
+  <rect x="0.75" y="0.75" width="1198.5" height="128.5" rx="15.25" fill="none" stroke="#E4E4E7" stroke-width="1.5"/>
+</svg>
